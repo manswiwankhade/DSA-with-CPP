@@ -4,4 +4,5 @@ This folder contains my C++ implementations and practical applications of Singly
 
 ## Project
 
-- Library Management using Singly Linked List
+- Library Management and Music Playlist using Singly Linked List
+  
