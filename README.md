@@ -1,21 +1,34 @@
-# DSA with C++
+# Data Structures and Algorithms in C++
 
-Welcome to my Data Structures and Algorithms repository using C++.
+A structured collection of Data Structures and Algorithms implementations using **C++**, created to strengthen my programming fundamentals, logical thinking, and problem-solving skills.
 
-This repository documents my learning journey, implementations, and problem-solving practice, organised into different levels.
+This repository represents my learning journey, with implementations organised by data structure and accompanied by practical code examples.
 
-## Learning Roadmap
+## 📚 Learning Roadmap
 
-- Level 01 – Basics
-- Level 02 – Linear Data Structures
-- Level 03 – Algorithms
-- Level 04 – Non-Linear Data Structures
-- Level 05 – Advanced DSA
+The repository is organised into the following levels:
 
-## Language
+### Level 01 – Linked Lists
 
+### Level 02 – Stack and Queue
+
+### Level 03 – Trees
+
+### Level 04 – Graphs
+
+
+## 💻 Programming Language
 - C++
 
-## Goal
+## 🎯 Objectives
+- Understand the fundamentals of data structures.
+- Learn how different data structures work and are implemented.
+- Improve logical thinking and problem-solving abilities.
+- Develop a strong foundation for technical interviews and competitive programming.
 
-To strengthen my problem-solving skills and build a strong foundation in Data Structures and Algorithms.
+## 📈 Progress Tracking
+
+This repository is a work in progress. New implementations and concepts will be added as I continue learning and practising.
+
+---
+
